@@ -6,41 +6,41 @@
     <title>DWEEB RECORDS</title>
     <style>
         body {
-            margin:0;
+            margin: 0;
             height: 100vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
-            align-items:center;
+            align-items: center;
             background-color: #222222;
             color: #FFF;
             font-family: "Trebuchet MS", "Gill Sans", sans-serif;
-            text-align: center
+            text-align: center;
         }
 
-        video{
+        video {
             position: fixed;
             top: 0;
             left: 0;
             width: 100%;
-            height:100%;
+            height: 100%;
             object-fit: cover;
             z-index: -1;
-            filter: brightness(.5);;
+            filter: brightness(.5);
         }
 
-
         h1 {
-          font-size: 2rem;
-          letter-spacing: 2px;
-          margin: 0px;
-          padding: 10px 20px;
-          text-shadow: 0 2px 8px rgba(0,0,0, 0.8);
+            font-size: 2rem;
+            letter-spacing: 2px;
+            margin: 0;
+            padding: 10px 20px;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
         }
 
         #enter {
-            position:fixed;
-            top: 0; left: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
             width: 100%;
             height: 100%;
             background: #222;
@@ -48,40 +48,27 @@
             border: none;
             font-family: inherit;
             font-size: 1.5rem;
-            letter-spacing:3px;
-            cursor: pointer
-        }
-        #update-note {
-            position: fixed;
-            bottom: 6px;
-            left: 0;
-            width: 100%;
-            margin: 0;
-            font-size: 0.7rem;
-            opacity: 0.7;
+            letter-spacing: 3px;
+            cursor: pointer;
         }
     </style>
 </head>
 <body>
-
     <button id="enter">CLICK TO ENTER</button>
 
     <video loop playsinline preload="auto" src="video/b.mp4"></video>
 
-    <h1>SITE WILL RELEASE SOON (very soon)</h1>
-      <h1 lang="ru">Мы сейчас обновляем сайт, скоро вернёмся!</h1>
-        <h1>Yes there will be commissions for those asking.</h1>
-    
+    <h1>IM ALMOST DONE</h1>
+    <h1 lang="ru">ОСТАЛИСЬ СУЩИЕ ПУСТЯКИ!</h1>
+
     <script>
         var vid = document.querySelector('video');
-        var btn = document.getElementById("enter")
+        var btn = document.getElementById("enter");
 
         btn.onclick = function() {
             vid.play();
             btn.style.display = 'none';
         };
     </script>
-
-    <p id="update-note">update might take a few months been busy with business offers soz</p>
 </body>
 </html>
